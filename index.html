@@ -1,0 +1,51 @@
+
+<!DOCTYPE html>
+<html lang="mk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SMART TV</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <a class="logo" href="#home">SMART TV</a>
+  <nav>
+    <a href="#home">Почетна</a>
+    <a href="#movies">Филмови</a>
+    <a href="#series">Серии</a>
+  </nav>
+  <span id="clock"></span>
+</header>
+
+<main id="home">
+  <section class="hero">
+    <p class="tag">MOVIGATO EDITION</p>
+    <h1>Твојата филмска вечер<br>почнува тука.</h1>
+    <p>Избери филм и отвори го оригиналниот Movigato плеер.</p>
+    <button onclick="open2026()">ФИЛМОВИ 2026</button>
+    <button class="secondary" onclick="openMovigato()">MOVIGATO</button>
+  </section>
+
+  <section class="search">
+    <h2>Пребарај филм</h2>
+    <input id="search" placeholder="Внеси име на филм..." oninput="renderMovies()">
+  </section>
+
+  <section id="movies">
+    <h2>🔥 Филмови 2026</h2>
+    <div id="movieGrid" class="grid"></div>
+    <p id="empty" hidden>Нема пронајдени филмови.</p>
+  </section>
+
+  <section id="series">
+    <h2>Серии</h2>
+    <button onclick="openSeries()">ОТВОРИ СЕРИИ</button>
+  </section>
+</main>
+
+<footer>SMART TV • MOVIGATO EDITION</footer>
+<script src="script.js"></script>
+</body>
+</html>

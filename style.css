@@ -1,0 +1,160 @@
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #090909;
+  color: white;
+  font-family: Arial, sans-serif;
+}
+
+header {
+  background: #111;
+  padding: 22px 4%;
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  justify-content: space-between;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.logo {
+  color: #e50914;
+  font-size: 30px;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+nav {
+  display: flex;
+  gap: 22px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-size: 17px;
+}
+
+#clock {
+  color: #aaa;
+}
+
+.hero {
+  min-height: 400px;
+  padding: 65px 6%;
+  background: linear-gradient(90deg, #000, #300909);
+}
+
+.hero h1 {
+  font-size: clamp(36px, 5vw, 60px);
+}
+
+.hero p {
+  color: #ccc;
+  font-size: 19px;
+}
+
+.tag {
+  color: #e50914 !important;
+  font-weight: bold;
+  letter-spacing: 3px;
+}
+
+button {
+  background: #e50914;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  padding: 15px 23px;
+  font-size: 17px;
+  font-weight: bold;
+  cursor: pointer;
+  margin: 8px 5px 8px 0;
+}
+
+button.secondary {
+  background: #444;
+}
+
+button:focus,
+a:focus,
+.movie:focus,
+input:focus {
+  outline: 4px solid white;
+  outline-offset: 4px;
+}
+
+.search,
+#movies,
+#series {
+  padding: 25px 4%;
+}
+
+.search input {
+  padding: 14px;
+  width: min(400px, 100%);
+  background: #202020;
+  border: 1px solid #555;
+  border-radius: 5px;
+  color: white;
+  font-size: 17px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+  gap: 18px;
+  margin-top: 20px;
+}
+
+.movie {
+  min-height: 230px;
+  padding: 20px;
+  border-radius: 8px;
+  background: linear-gradient(145deg, #702020, #171717);
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  cursor: pointer;
+  border: 1px solid #333;
+}
+
+.movie h3 {
+  font-size: 21px;
+}
+
+.movie p {
+  color: #ccc;
+}
+
+.movie:hover,
+.movie:focus {
+  transform: scale(1.03);
+}
+
+footer {
+  padding: 30px;
+  text-align: center;
+  color: #777;
+  background: #111;
+}
+
+@media(max-width: 650px) {
+  header {
+    flex-wrap: wrap;
+  }
+
+  nav {
+    order: 3;
+    width: 100%;
+  }
+
+  .grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
